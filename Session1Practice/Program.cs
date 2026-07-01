@@ -53,7 +53,7 @@
             //////////////////////////////////////////////////////////////////////////////////////
 
             //Conditional Statements ( if-else Statement and switch-case Statement )
-            
+            /*
             Console.Write("Enter Your Grade: ");
             float Grade = float.Parse(Console.ReadLine());
 
@@ -82,7 +82,49 @@
             {
                 Console.WriteLine("You Entered a Wrong Grade. Please Enter a Valid Grade");
             }
-            
+            */
+
+            //////////////////////////////////////////////////////////////////////////////////////
+
+            //Use of switch-case Statement
+
+            Console.WriteLine("Welcome to the Main Menu");
+            Console.WriteLine("1. Addition");
+            Console.WriteLine("2. Subtraction");
+            Console.WriteLine("3. Multiplication");
+
+            Console.WriteLine("Please Choose an Option");
+            int option = int.Parse(Console.ReadLine());
+
+            Console.Write("Enter the First Number: ");
+            float n1 = float.Parse(Console.ReadLine());
+
+            Console.Write("Enter the Second Number: ");
+            float n2 = float.Parse(Console.ReadLine());
+
+            switch (option)
+            {
+                case 1:
+                    float AdditionResult = n1 + n2;
+                    Console.WriteLine("Addition Result = " + AdditionResult);
+                    break;
+
+                case 2:
+                    float SubtractionResult = n1 - n2;
+                    Console.WriteLine("Subtraction Result = " + SubtractionResult);
+                    break;
+
+                case 3:
+                    float MultiplicationResult = n1 * n2;
+                    Console.WriteLine("Multiplication Result = " + MultiplicationResult);
+                    break;
+
+                default:
+                    Console.WriteLine("Please Select a Valid Option");
+                    break;
+
+            }
+
         }
     }
 }
