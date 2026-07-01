@@ -24,7 +24,7 @@
             //////////////////////////////////////////////////////////////////////////////////////
 
             // Program that uses the Arithmetic and Logical Operators
-            
+            /*
             Console.Write("Enter the First Number: ");
             float n1 = float.Parse(Console.ReadLine());
 
@@ -48,9 +48,41 @@
 
             Console.WriteLine("Comparison Result = " + ComparisonResult);
             Console.WriteLine("And Result = " + AndResult);
+            */
+
+            //////////////////////////////////////////////////////////////////////////////////////
+
+            //Conditional Statements ( if-else Statement and switch-case Statement )
             
+            Console.Write("Enter Your Grade: ");
+            float Grade = float.Parse(Console.ReadLine());
 
-
+            //Use of if-else Statement
+            if (Grade >= 0 && Grade < 50)
+            {
+                Console.WriteLine("You Failed");
+            }
+            else if (Grade >= 50 && Grade < 60)
+            {
+                Console.WriteLine("You passed with Grade: D");
+            }
+            else if (Grade >= 60 && Grade < 70)
+            {
+                Console.WriteLine("You passed with Grade: C");
+            }
+            else if (Grade >= 70 && Grade < 80)
+            {
+                Console.WriteLine("You passed with Grade: B");
+            }
+            else if (Grade > 80)
+            {
+                Console.WriteLine("You passed with Grade: A");
+            }
+            else
+            {
+                Console.WriteLine("You Entered a Wrong Grade. Please Enter a Valid Grade");
+            }
+            
         }
     }
 }
